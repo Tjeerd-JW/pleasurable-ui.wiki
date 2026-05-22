@@ -15,4 +15,4 @@ Zit vast bij een kleurcontrast in de a knoppen.
 * Jasin: ik heb aan de footer gewerkt en die afgemaakt. ik ga nu aan de lado pagina zitten en dat maken. ik heb nog geen dynamisch data, daarvoor moet ik met krijn erover praten.
 * Mohamed:
 * Tjeerd:
-* Rowan:
+* Rowan: ik heb aan de news pagina gewerkt alleen de hero en de nav moeten nog toegevoegd worden. ook heb ik veel pull request gereviewed. ik loop niet vast
